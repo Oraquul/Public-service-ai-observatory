@@ -9,6 +9,20 @@
   },
   "editions": [
     {
+      "date": "2026-12-05",
+      "week": "2026-W49",
+      "title": "Posts Compendium for Weekly Audio Review",
+      "theme": "Africa is now writing the measures it will be judged by (AfCFTA indicators, EUDR farm data, public-sector AI rules, compute access, export paperwork timings).",
+      "pdf": "posts-compendium-2026-12-05.pdf",
+      "audio": {
+        "title": "Counting What Counts",
+        "youtubeId": "StM2mzYllG4",
+        "url": "https://youtu.be/StM2mzYllG4",
+        "date": "2026-12-05",
+        "duration": "8:57"
+      }
+    },
+    {
       "date": "2026-11-28",
       "week": "2026-W48",
       "title": "Posts Compendium for Weekly Audio Review",
