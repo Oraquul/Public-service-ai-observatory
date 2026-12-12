@@ -244,6 +244,23 @@ for (const edition of compendiumData.editions) {
     fail("Weekly compendium PDF links do not open in a new tab");
   }
 }
+for (const edition of compendiumData.editions.filter((item) => item.audioComingSoon)) {
+  const marker = `id="edition-${edition.date}"`;
+  const start = compendiumHtml.indexOf(marker);
+  const next = start === -1 ? -1 : compendiumHtml.indexOf('class="edition-card"', start + marker.length);
+  const block = start === -1 ? "" : compendiumHtml.slice(start, next === -1 ? undefined : next);
+  const cardAt = block.indexOf('class="episode-card"');
+  const card = cardAt === -1 ? "" : block.slice(cardAt);
+  if (!card.includes("Episode coming soon")) {
+    fail(`Weekly compendium is missing the coming soon card for ${edition.date}`);
+  }
+  if (/<a\b|youtu\.be|youtube\.com|data-load-youtube|Duration |Load the episode|Watch on OraquulTV/i.test(card)) {
+    fail(`Coming soon card for ${edition.date} includes a link, duration, or player`);
+  }
+  if (homeHtml.includes("Episode coming soon") || watch.includes("Episode coming soon")) {
+    fail("A coming soon episode is shown outside the weekly compendium");
+  }
+}
 const withAudio = editionsByDate.filter((edition) => edition.audio);
 if (withAudio.length < 2) fail("Expected audio episodes in the compendium data");
 for (const edition of withAudio) {
