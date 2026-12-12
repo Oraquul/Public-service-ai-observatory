@@ -536,7 +536,7 @@ summary {
 
 .episode-card .video-frame { background: #111827; }
 
-a.episode-stage {
+.episode-stage {
   position: relative;
   isolation: isolate;
   display: flex;
@@ -550,10 +550,11 @@ a.episode-stage {
   border-top: 3px solid transparent;
   line-height: 1.35;
   text-decoration: none;
-  cursor: pointer;
 }
 
-a.episode-stage::before {
+a.episode-stage { cursor: pointer; }
+
+.episode-stage::before {
   content: "";
   position: absolute;
   inset: 0;
@@ -568,7 +569,7 @@ a.episode-stage::before {
   mask-image: linear-gradient(180deg, transparent 0%, #000 42%);
 }
 
-a.episode-stage::after {
+.episode-stage::after {
   content: "";
   position: absolute;
   top: 0.85rem;

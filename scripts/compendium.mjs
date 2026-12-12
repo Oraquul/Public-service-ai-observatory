@@ -66,6 +66,12 @@ export function loadCompendium(root) {
       bytes: fs.statSync(pdfPath).size,
       pdfUrl: `assets/compendium/${edition.pdf}`,
     };
+    if ("audioComingSoon" in edition && edition.audioComingSoon !== true) {
+      throw new Error(`${edition.date} audioComingSoon must be true`);
+    }
+    if (edition.audioComingSoon && edition.audio) {
+      throw new Error(`${edition.date} cannot list an episode and mark it as coming soon`);
+    }
     if (edition.audio) {
       const audio = edition.audio;
       for (const field of ["title", "youtubeId", "url", "date", "duration"]) {
@@ -132,6 +138,27 @@ function accentFor(editions, edition) {
   return ACCENTS[(index < 0 ? 0 : index) % ACCENTS.length];
 }
 
+function comingSoonMeta(edition) {
+  const parts = [formatDate(edition.date)];
+  if (edition.week) parts.push(edition.week);
+  return parts.join(" · ");
+}
+
+export function comingSoonCard(edition, headingLevel, accent = "violet") {
+  const safeAccent = ACCENTS.includes(accent) ? accent : ACCENTS[0];
+  return `<article class="episode-card">
+    <div class="video-panel">
+      <div class="episode-stage accent-${safeAccent}">
+        <span class="episode-label">OraquulTV · Audio Overviews</span>
+        <span class="episode-body">
+          <h${headingLevel} class="episode-title">Episode coming soon</h${headingLevel}>
+          <span class="episode-meta">${escapeHtml(comingSoonMeta(edition))}</span>
+        </span>
+      </div>
+    </div>
+  </article>`;
+}
+
 export function episodeCard(edition, headingLevel, accent = "teal") {
   const audio = edition.audio;
   if (!audio) return "";
@@ -164,7 +191,7 @@ function editionArticle(edition, fromUrl, editions) {
     <h3>${escapeHtml(dateLabel)}</h3>
     <p>${escapeHtml(edition.theme)}</p>
     <p>${externalLink(pdfHref, `Open the PDF <span class="visually-hidden">for ${escapeHtml(dateLabel)} </span>(${size})`)}</p>
-    ${episodeCard(edition, 4, accentFor(editions, edition))}
+    ${edition.audioComingSoon ? comingSoonCard(edition, 4) : episodeCard(edition, 4, accentFor(editions, edition))}
   </article>`;
 }
 

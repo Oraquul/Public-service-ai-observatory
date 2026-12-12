@@ -58,7 +58,7 @@ The weekly compendium page, the Weekly Audio Overviews section on Watch, and the
 }
 ```
 
-Leave out `audio` when that week has no OraquulTV episode. Leave out `week` only when the PDF does not give a week label. Take `title` and `theme` from the edition. Do not add a personal name. The build rejects one.
+Leave out `audio` when that week has no OraquulTV episode. Set `"audioComingSoon": true` when an episode is not yet public: the compendium page shows an episode card that says Episode coming soon, with no address and no duration. Do not set both `audio` and `audioComingSoon`. Leave out `week` only when the PDF does not give a week label. Take `title` and `theme` from the edition. Do not add a personal name. The build rejects one.
 
 3. Run `npm run build` and `npm run check`.
 
