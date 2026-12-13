@@ -14,7 +14,13 @@
       "title": "Posts Compendium for Weekly Audio Review",
       "theme": "Agreements Into Systems. Africa's agreements only matter once they become working systems (EUDR information systems and repositories, one-stop border posts as agreements between systems, digital trade rules and cross-border payments for small businesses, the East African AI strategy's pooled infrastructure, rentable versus on-paper compute). This edition carries five unposted research drafts.",
       "pdf": "posts-compendium-2026-12-12.pdf",
-      "audioComingSoon": true
+      "audio": {
+        "title": "Agreements Into Systems",
+        "youtubeId": "ZZBZtTJsvm8",
+        "url": "https://youtu.be/ZZBZtTJsvm8",
+        "date": "2026-12-12",
+        "duration": "12:30"
+      }
     },
     {
       "date": "2026-12-05",
@@ -77,35 +83,70 @@
       "week": "2026-W45",
       "title": "Posts Compendium for Weekly Audio Review",
       "theme": "Where control should sit when AI and digital systems handle money, data and compliance.",
-      "pdf": "posts-compendium-2026-11-08.pdf"
+      "pdf": "posts-compendium-2026-11-08.pdf",
+      "audio": {
+        "title": "Where Control Should Sit",
+        "youtubeId": "oVy4z8Sb68k",
+        "url": "https://youtu.be/oVy4z8Sb68k",
+        "date": "2026-11-08",
+        "duration": "10:28"
+      }
     },
     {
       "date": "2026-11-01",
       "week": "2026-W44",
       "title": "Posts Compendium for Weekly Audio Review",
       "theme": "AI and digital trade depend on trusted, linked records before they depend on technology.",
-      "pdf": "posts-compendium-2026-11-01.pdf"
+      "pdf": "posts-compendium-2026-11-01.pdf",
+      "audio": {
+        "title": "Trusted Records First",
+        "youtubeId": "0U8YbluKIBs",
+        "url": "https://youtu.be/0U8YbluKIBs",
+        "date": "2026-11-01",
+        "duration": "12:40"
+      }
     },
     {
       "date": "2026-10-25",
       "week": "2026-W43",
       "title": "Posts Compendium for Weekly Audio Review",
       "theme": "From verification and evidence to the plumbing of trade, and to the politics of rules written outside Africa.",
-      "pdf": "posts-compendium-2026-10-25.pdf"
+      "pdf": "posts-compendium-2026-10-25.pdf",
+      "audio": {
+        "title": "Evidence Before Claims",
+        "youtubeId": "MQW_DYBN34g",
+        "url": "https://youtu.be/MQW_DYBN34g",
+        "date": "2026-10-25",
+        "duration": "12:58"
+      }
     },
     {
       "date": "2026-10-18",
       "week": "2026-W42",
       "title": "Posts Compendium for Weekly Audio Review",
       "theme": "From principle to evidence of practice elsewhere: national traceability, cocoa finance tied to EUDR compliance, ministries organising around AI, and AI that flags but does not decide.",
-      "pdf": "posts-compendium-2026-10-18.pdf"
+      "pdf": "posts-compendium-2026-10-18.pdf",
+      "audio": {
+        "title": "Learning From Practice Elsewhere",
+        "youtubeId": "1YnXRpVDRgE",
+        "url": "https://youtu.be/1YnXRpVDRgE",
+        "date": "2026-10-18",
+        "duration": "12:39"
+      }
     },
     {
       "date": "2026-10-16",
       "week": "2026-W42",
       "title": "Posts Compendium for Weekly Audio Review",
       "theme": "Themes named in this edition: AI for Africa and the public sector; AfCFTA, trade facilitation and digital trade rails; export readiness, SMEs and market access; cocoa, EUDR and traceability; AI oracles and the Abundance thesis; energy and industrial competitiveness; leadership, project governance and professional networks.",
-      "pdf": "posts-compendium-2026-10-16.pdf"
+      "pdf": "posts-compendium-2026-10-16.pdf",
+      "audio": {
+        "title": "Proof Before Promise",
+        "youtubeId": "Gef49vOTldY",
+        "url": "https://youtu.be/Gef49vOTldY",
+        "date": "2026-10-16",
+        "duration": "12:44"
+      }
     }
   ]
 }
