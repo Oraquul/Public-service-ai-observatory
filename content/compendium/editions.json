@@ -9,6 +9,20 @@
   },
   "editions": [
     {
+      "date": "2026-12-26",
+      "week": "2026-W52",
+      "title": "Posts Compendium for Weekly Audio Review",
+      "theme": "Deadlines Meet Reality. Five fresh dated research drafts (21 to 25 December 2026) covering the EUDR four days before its 30 December application, Nigeria's inspections ahead of the 1 January 2027 payment data localisation deadline, UNDP's Lagos lessons on AI compute engineering at Kasi Cloud, Gabon's 2026–2030 national AI strategy, and Nigeria's Q3 2026 non-oil and AfCFTA export concentration, each with African development and Benevolent Tokenomics analysis.",
+      "pdf": "posts-compendium-2026-12-26.pdf",
+      "audio": {
+        "title": "Deadlines Meet Reality",
+        "youtubeId": "x9BxpGJ1sVI",
+        "url": "https://youtu.be/x9BxpGJ1sVI",
+        "date": "2026-12-26",
+        "duration": "11:18"
+      }
+    },
+    {
       "date": "2026-12-19",
       "week": "2026-W51",
       "title": "Posts Compendium for Weekly Audio Review",
